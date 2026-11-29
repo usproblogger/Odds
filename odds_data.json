@@ -1,101 +1,13 @@
 [
   {
-    "sport": "hockey",
-    "gameDate": "2026-11-29T00:10:00Z",
-    "awayTeam": "Calgary Flames",
-    "homeTeam": "New York Rangers",
-    "awayOdds": "+136",
-    "homeOdds": "-161",
-    "favTeam": "New York Rangers",
-    "leadML": -161,
-    "gap": 14
-  },
-  {
-    "sport": "hockey",
-    "gameDate": "2026-11-29T00:10:00Z",
-    "awayTeam": "Ottawa Senators",
-    "homeTeam": "Carolina Hurricanes",
-    "awayOdds": "+215",
-    "homeOdds": "-263",
-    "favTeam": "Carolina Hurricanes",
-    "leadML": -263,
-    "gap": 14
-  },
-  {
-    "sport": "hockey",
-    "gameDate": "2026-11-29T00:10:00Z",
-    "awayTeam": "Nashville Predators",
-    "homeTeam": "Detroit Red Wings",
-    "awayOdds": "-110",
-    "homeOdds": "-110",
-    "favTeam": "Detroit Red Wings",
-    "leadML": -110,
-    "gap": 14
-  },
-  {
-    "sport": "basketball",
-    "gameDate": "2026-11-29T01:10:00Z",
-    "awayTeam": "Indiana Pacers",
-    "homeTeam": "Chicago Bulls",
-    "awayOdds": "-130",
-    "homeOdds": "+110",
-    "favTeam": "Indiana Pacers",
-    "leadML": -130,
-    "gap": 14
-  },
-  {
-    "sport": "basketball",
-    "gameDate": "2026-11-29T01:10:00Z",
-    "awayTeam": "Oklahoma City Thunder",
-    "homeTeam": "Milwaukee Bucks",
-    "awayOdds": "-833",
-    "homeOdds": "+560",
-    "favTeam": "Oklahoma City Thunder",
-    "leadML": -833,
-    "gap": 14
-  },
-  {
-    "sport": "basketball",
-    "gameDate": "2026-11-29T01:40:00Z",
-    "awayTeam": "Philadelphia 76ers",
-    "homeTeam": "Houston Rockets",
-    "awayOdds": "+480",
-    "homeOdds": "-667",
-    "favTeam": "Houston Rockets",
-    "leadML": -667,
-    "gap": 14
-  },
-  {
-    "sport": "soccer",
-    "gameDate": "2026-11-29T10:30:00Z",
-    "awayTeam": "Kocaelispor",
-    "homeTeam": "\u00c7orum FK",
-    "awayOdds": "+295",
-    "homeOdds": "-132",
-    "favTeam": "\u00c7orum FK",
-    "leadML": -132,
-    "gap": 14
-  },
-  {
-    "sport": "soccer",
-    "gameDate": "2026-11-29T13:00:00Z",
-    "awayTeam": "Basaksehir",
-    "homeTeam": "Ey\u00fcpspor",
-    "awayOdds": "-250",
-    "homeOdds": "+525",
-    "favTeam": "Basaksehir",
-    "leadML": -250,
-    "gap": 14
-  },
-  {
     "sport": "soccer",
     "gameDate": "2026-11-29T16:00:00Z",
     "awayTeam": "Erzurum BB",
     "homeTeam": "Fenerbahce",
     "awayOdds": "+1000",
-    "homeOdds": "-500",
+    "homeOdds": "-556",
     "favTeam": "Fenerbahce",
-    "leadML": -500,
+    "leadML": -556,
     "gap": 14
   },
   {
@@ -103,10 +15,10 @@
     "gameDate": "2026-11-29T18:00:00Z",
     "awayTeam": "Atlanta Falcons",
     "homeTeam": "Minnesota Vikings",
-    "awayOdds": "+245",
-    "homeOdds": "-303",
+    "awayOdds": "+261",
+    "homeOdds": "-323",
     "favTeam": "Minnesota Vikings",
-    "leadML": -303,
+    "leadML": -323,
     "gap": 14
   },
   {
@@ -114,10 +26,10 @@
     "gameDate": "2026-11-29T18:00:00Z",
     "awayTeam": "Baltimore Ravens",
     "homeTeam": "Houston Texans",
-    "awayOdds": "+265",
-    "homeOdds": "-333",
+    "awayOdds": "+253",
+    "homeOdds": "-312",
     "favTeam": "Houston Texans",
-    "leadML": -333,
+    "leadML": -312,
     "gap": 14
   },
   {
@@ -125,10 +37,87 @@
     "gameDate": "2026-11-29T18:00:00Z",
     "awayTeam": "New Orleans Saints",
     "homeTeam": "Cincinnati Bengals",
-    "awayOdds": "+416",
+    "awayOdds": "+410",
     "homeOdds": "-556",
     "favTeam": "Cincinnati Bengals",
     "leadML": -556,
+    "gap": 14
+  },
+  {
+    "sport": "hockey",
+    "gameDate": "2026-11-29T19:10:00Z",
+    "awayTeam": "Minnesota Wild",
+    "homeTeam": "Chicago Blackhawks",
+    "awayOdds": "-250",
+    "homeOdds": "+205",
+    "favTeam": "Minnesota Wild",
+    "leadML": -250,
+    "gap": 14
+  },
+  {
+    "sport": "basketball",
+    "gameDate": "2026-11-29T20:40:00Z",
+    "awayTeam": "Miami Heat",
+    "homeTeam": "Cleveland Cavaliers",
+    "awayOdds": "-112",
+    "homeOdds": "-104",
+    "favTeam": "Miami Heat",
+    "leadML": -112,
+    "gap": 14
+  },
+  {
+    "sport": "basketball",
+    "gameDate": "2026-11-29T21:10:00Z",
+    "awayTeam": "Boston Celtics",
+    "homeTeam": "San Antonio Spurs",
+    "awayOdds": "+166",
+    "homeOdds": "-196",
+    "favTeam": "San Antonio Spurs",
+    "leadML": -196,
+    "gap": 17
+  },
+  {
+    "sport": "basketball",
+    "gameDate": "2026-11-29T21:10:00Z",
+    "awayTeam": "Los Angeles Lakers",
+    "homeTeam": "Memphis Grizzlies",
+    "awayOdds": "-196",
+    "homeOdds": "+164",
+    "favTeam": "Los Angeles Lakers",
+    "leadML": -196,
+    "gap": 19
+  },
+  {
+    "sport": "hockey",
+    "gameDate": "2026-11-29T22:00:00Z",
+    "awayTeam": "Vancouver Canucks",
+    "homeTeam": "Boston Bruins",
+    "awayOdds": "+240",
+    "homeOdds": "-294",
+    "favTeam": "Boston Bruins",
+    "leadML": -294,
+    "gap": 14
+  },
+  {
+    "sport": "soccer",
+    "gameDate": "2026-11-30T16:00:00Z",
+    "awayTeam": "Trabzonspor",
+    "homeTeam": "Goztepe",
+    "awayOdds": "+100",
+    "homeOdds": "+220",
+    "favTeam": "Trabzonspor",
+    "leadML": 100,
+    "gap": 14
+  },
+  {
+    "sport": "soccer",
+    "gameDate": "2026-11-30T18:00:00Z",
+    "awayTeam": "Galatasaray",
+    "homeTeam": "Besiktas JK",
+    "awayOdds": "+200",
+    "homeOdds": "+110",
+    "favTeam": "Besiktas JK",
+    "leadML": 110,
     "gap": 14
   }
 ]

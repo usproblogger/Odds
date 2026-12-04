@@ -1,90 +1,79 @@
 [
   {
     "sport": "basketball",
-    "gameDate": "2026-12-04T01:10:00Z",
-    "awayTeam": "Cleveland Cavaliers",
-    "homeTeam": "Chicago Bulls",
-    "awayOdds": "-185",
-    "homeOdds": "+154",
-    "favTeam": "Cleveland Cavaliers",
-    "leadML": -185,
-    "gap": 14
-  },
-  {
-    "sport": "hockey",
-    "gameDate": "2026-12-04T01:10:00Z",
-    "awayTeam": "Buffalo Sabres",
-    "homeTeam": "Calgary Flames",
-    "awayOdds": "-154",
-    "homeOdds": "+130",
-    "favTeam": "Buffalo Sabres",
-    "leadML": -154,
-    "gap": 14
-  },
-  {
-    "sport": "hockey",
-    "gameDate": "2026-12-04T01:10:00Z",
-    "awayTeam": "Chicago Blackhawks",
-    "homeTeam": "Nashville Predators",
-    "awayOdds": "+164",
-    "homeOdds": "-196",
-    "favTeam": "Nashville Predators",
-    "leadML": -196,
-    "gap": 14
-  },
-  {
-    "sport": "hockey",
-    "gameDate": "2026-12-04T01:10:00Z",
-    "awayTeam": "Washington Capitals",
-    "homeTeam": "Edmonton Oilers",
-    "awayOdds": "-102",
-    "homeOdds": "-118",
-    "favTeam": "Edmonton Oilers",
-    "leadML": -118,
-    "gap": 14
-  },
-  {
-    "sport": "football",
-    "gameDate": "2026-12-04T01:15:00Z",
-    "awayTeam": "Kansas City Chiefs",
-    "homeTeam": "Los Angeles Rams",
-    "awayOdds": "-101",
-    "homeOdds": "-118",
-    "favTeam": "Los Angeles Rams",
-    "leadML": -118,
-    "gap": 20
-  },
-  {
-    "sport": "basketball",
-    "gameDate": "2026-12-04T03:10:00Z",
-    "awayTeam": "Utah Jazz",
-    "homeTeam": "Portland Trail Blazers",
-    "awayOdds": "+330",
-    "homeOdds": "-417",
-    "favTeam": "Portland Trail Blazers",
-    "leadML": -417,
-    "gap": 14
-  },
-  {
-    "sport": "basketball",
     "gameDate": "2026-12-05T00:10:00Z",
     "awayTeam": "Philadelphia 76ers",
     "homeTeam": "Atlanta Hawks",
-    "awayOdds": "-118",
-    "homeOdds": "-101",
+    "awayOdds": "-120",
+    "homeOdds": "+102",
     "favTeam": "Philadelphia 76ers",
-    "leadML": -118,
+    "leadML": -120,
     "gap": 14
+  },
+  {
+    "sport": "hockey",
+    "gameDate": "2026-12-05T00:10:00Z",
+    "awayTeam": "San Jose Sharks",
+    "homeTeam": "New York Islanders",
+    "awayOdds": "+145",
+    "homeOdds": "-175",
+    "favTeam": "New York Islanders",
+    "leadML": -175,
+    "gap": 14
+  },
+  {
+    "sport": "hockey",
+    "gameDate": "2026-12-05T01:10:00Z",
+    "awayTeam": "Chicago Blackhawks",
+    "homeTeam": "St Louis Blues",
+    "awayOdds": "+225",
+    "homeOdds": "-278",
+    "favTeam": "St Louis Blues",
+    "leadML": -278,
+    "gap": 14
+  },
+  {
+    "sport": "hockey",
+    "gameDate": "2026-12-05T02:10:00Z",
+    "awayTeam": "Buffalo Sabres",
+    "homeTeam": "Vancouver Canucks",
+    "awayOdds": "-204",
+    "homeOdds": "+170",
+    "favTeam": "Buffalo Sabres",
+    "leadML": -204,
+    "gap": 14
+  },
+  {
+    "sport": "basketball",
+    "gameDate": "2026-12-05T02:40:00Z",
+    "awayTeam": "San Antonio Spurs",
+    "homeTeam": "Dallas Mavericks",
+    "awayOdds": "-333",
+    "homeOdds": "+271",
+    "favTeam": "San Antonio Spurs",
+    "leadML": -333,
+    "gap": 14
+  },
+  {
+    "sport": "basketball",
+    "gameDate": "2026-12-06T00:40:00Z",
+    "awayTeam": "Boston Celtics",
+    "homeTeam": "Detroit Pistons",
+    "awayOdds": "-147",
+    "homeOdds": "+124",
+    "favTeam": "Boston Celtics",
+    "leadML": -147,
+    "gap": 17
   },
   {
     "sport": "football",
     "gameDate": "2026-12-06T18:00:00Z",
     "awayTeam": "Detroit Lions",
     "homeTeam": "Atlanta Falcons",
-    "awayOdds": "-250",
-    "homeOdds": "+205",
+    "awayOdds": "-244",
+    "homeOdds": "+203",
     "favTeam": "Detroit Lions",
-    "leadML": -250,
+    "leadML": -244,
     "gap": 14
   },
   {
@@ -92,10 +81,21 @@
     "gameDate": "2026-12-06T18:00:00Z",
     "awayTeam": "Jacksonville Jaguars",
     "homeTeam": "Chicago Bears",
-    "awayOdds": "+135",
-    "homeOdds": "-161",
+    "awayOdds": "+138",
+    "homeOdds": "-164",
     "favTeam": "Chicago Bears",
-    "leadML": -161,
+    "leadML": -164,
+    "gap": 14
+  },
+  {
+    "sport": "football",
+    "gameDate": "2026-12-06T18:00:00Z",
+    "awayTeam": "Cincinnati Bengals",
+    "homeTeam": "Cleveland Browns",
+    "awayOdds": "-345",
+    "homeOdds": "+279",
+    "favTeam": "Cincinnati Bengals",
+    "leadML": -345,
     "gap": 14
   },
   {
@@ -126,9 +126,9 @@
     "awayTeam": "Celta Vigo",
     "homeTeam": "Marseille",
     "awayOdds": "+180",
-    "homeOdds": "+150",
+    "homeOdds": "+145",
     "favTeam": "Marseille",
-    "leadML": 150,
+    "leadML": 145,
     "gap": 14
   }
 ]
